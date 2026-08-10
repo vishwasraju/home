@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vasudhaiva Kutumbakam</string>
+    
+    <!-- Sub-apps -->
+    <string name="subapp_electricity">Electricity Bill</string>
+    <string name="subapp_grocery">Grocery</string>
+    <string name="subapp_documents">Documents</string>
+    <string name="subapp_expenses">Expenses</string>
+    <string name="subapp_reminders">Reminders</string>
+    
+    <!-- Status -->
+    <string name="active">Active</string>
+    <string name="coming_soon">Coming Soon</string>
+    
+    <!-- Common UI -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="retake">Retake</string>
+    <string name="confirm">Confirm</string>
+    
+    <!-- Field labels -->
+    <string name="bill_amount_label">Amount</string>
+    <string name="bill_date_label">Date</string>
+    <string name="bill_due_date_label">Due Date</string>
+</resources>
